@@ -86,3 +86,14 @@ Markdown
 > 给出一些例子代码：
 > 
 >     return shell_exec("echo $input | $markdown_script");
+
+## 7. 插入图像
+![美丽的花儿](http://ww2.sinaimg.cn/large/56d258bdjw1eugeubg8ujj21kw16odn6.jpg)
+
+## 8内容目录
+[TOC]
+## 注脚
+使用 Markdown[^1]可以效率的书写文档, 直接转换成 HTML[^2], 你可以使用 Leanote[^Le] 编辑器进行书写。  
+[^1]:Markdown是一种纯文本标记语言
+[^2]:HyperText Markup Language 超文本标记语言
+[^Le]:开源笔记平台，支持Markdown和笔记直接发为博文
